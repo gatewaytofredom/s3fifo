@@ -1,0 +1,18 @@
+[package]
+name = "s3fifo"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Zero-dependency, no_std S3-FIFO cache with SIMD-accelerated SwissTable probing and &self reads"
+repository = "https://github.com/gatewaytofredom/s3fifo"
+keywords = ["cache", "s3-fifo", "no-std", "simd", "eviction"]
+categories = ["caching", "data-structures", "no-std"]
+readme = "README.md"
+
+[features]
+default = ["std"]
+std = []
+pure-rust = []
+
+[dependencies]

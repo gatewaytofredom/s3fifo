@@ -1,0 +1,7 @@
+# Agent instruction files (keep out of git)
+AGENTS.md
+CLAUDE.md
+
+# Rust build artifacts
+/target/
+Cargo.lock
